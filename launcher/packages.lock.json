@@ -16,11 +16,11 @@
       },
       "PeNet": {
         "type": "Direct",
-        "requested": "[6.1.2, )",
-        "resolved": "6.1.2",
-        "contentHash": "iA4YoK12fozNlikTmedzWkH8RxxfjzC5Z321MRTutQbik/90U5sRW7Vab49+o5u7rZBhjq3nBDjjXv9B83jiaQ==",
+        "requested": "[6.1.3, )",
+        "resolved": "6.1.3",
+        "contentHash": "kL44XlQiLHUZNEZDd9OzW2ovGy5CRcUIRdDbozuAdh0UXJQfoK49wr/agZQuaPnSTnViPSyOJv5GxAKCxXfaCQ==",
         "dependencies": {
-          "System.Security.Cryptography.Pkcs": "10.0.7"
+          "System.Security.Cryptography.Pkcs": "11.0.1"
         }
       },
       "System.Security.Cryptography.Pkcs": {
